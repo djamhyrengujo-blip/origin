@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitPlatform</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particles Background -->
+    <div id="particles"></div>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <h1>FitDjam</h1>
+            <ul>
+                <li><a href="#workouts">Workouts</a></li>
+                <li><a href="#nutrition">Nutrition</a></li>
+                <li><a href="#mindset">Mindset</a></li>
+                <li><a href="#recovery">Recovery</a></li>
+                <li><a href="#habits">Habits</a></li>
+                <li><button id="theme-toggle">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Welcome to FitDjam</h2>
+        <p>Your all-in-one guide to a healthier, stronger, and happier you!</p>
+        <button id="start-btn">Get Started</button>
+    </section>
+
+    <!-- Workouts Section -->
+    <section id="workouts">
+        <h2>Workout Programs</h2>
+        <div class="cards-container" id="workout-cards">
+            <div class="card">Cardio Blast</div>
+            <div class="card">Strength Training</div>
+            <div class="card">Flexibility</div>
+            <div class="card">HIIT Challenge</div>
+            <div class="card">Core Stability</div>
+        </div>
+    </section>
+
+    <!-- Nutrition Section -->
+    <section id="nutrition">
+        <h2>Nutrition Tips</h2>
+        <ul class="nutrition-list">
+            <li>Eat more protein 🥩</li>
+            <li>Stay hydrated 💧</li>
+            <li>Include healthy fats 🥑</li>
+            <li>Limit processed foods 🍔</li>
+            <li>Eat colorful fruits & veggies 🍎🥦</li>
+            <li>Balance carbs for energy 🍞</li>
+        </ul>
+    </section>
+
+    <!-- Mindset Section -->
+    <section id="mindset">
+        <h2>Mindset & Motivation</h2>
+        <ul class="mindset-list">
+            <li>Set clear, realistic goals 🎯</li>
+            <li>Visualize success 🧘‍♂️</li>
+            <li>Practice gratitude daily 🙏</li>
+            <li>Track progress, not perfection 📈</li>
+        </ul>
+    </section>
+
+    <!-- Recovery Section -->
+    <section id="recovery">
+        <h2>Recovery & Mobility</h2>
+        <ul class="recovery-list">
+            <li>Sleep 7-9 hours 🛌</li>
+            <li>Stretch after workouts 🤸‍♀️</li>
+            <li>Foam rolling for muscles 🏋️‍♂️</li>
+            <li>Meditation & breathing 🧘</li>
+        </ul>
+    </section>
+
+    <!-- Habit Tracker Section -->
+    <section id="habits">
+        <h2>Daily Habit Tracker</h2>
+        <div class="habit-tracker">
+            <label><input type="checkbox" data-habit="workout"/> Morning Workout</label>
+            <label><input type="checkbox" data-habit="water"/> Drink 2L Water</label>
+            <label><input type="checkbox" data-habit="meals"/> Eat Balanced Meals</label>
+            <label><input type="checkbox" data-habit="stretch"/> Stretching</label>
+            <label><input type="checkbox" data-habit="meditation"/> Meditation</label>
+        </div>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 FitPlatform | Developed by Djamhyre Ngujo</p>
+    </footer>
+
+    <!-- Particles Library -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.1/tsparticles.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
